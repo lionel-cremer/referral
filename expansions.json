@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "208b8e70-3b91-488b-886d-23d90633041b",
+  "id" : "9f62d6a0-3f1c-4ede-a252-ec044dbb83ab",
   "meta" : {
-    "lastUpdated" : "2024-09-24T14:42:10.310+00:00"
+    "lastUpdated" : "2024-11-20T15:46:25.627+00:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -19,7 +19,7 @@
       "title" : "BeVSAnnex81ReasonCode",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -28,8 +28,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:5a7110c9-3059-406f-a4df-b27d04fc072f",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:419265e8-3b71-4643-8466-4bf5d52eb6f5",
+        "timestamp" : "2024-11-20T15:47:06+00:00",
         "total" : 12,
         "offset" : 0,
         "parameter" : [{
@@ -629,8 +629,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:f0d6e53e-7d48-4f8e-a900-9cf17d48c4d3",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:7079c3d3-ad99-42f7-b787-c203368e27e3",
+        "timestamp" : "2024-11-20T15:47:06+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -3197,7 +3197,7 @@
       "title" : "BeVSPerformerTaskStatusReason",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3206,8 +3206,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:640ba1b0-e4df-44a9-a8ac-01b49a4bf62f",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:7b844bbb-7319-492d-92cd-da63fa2c4533",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -3282,7 +3282,7 @@
       "title" : "BeVSPrescriptionStatusReason",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3291,8 +3291,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:e7b3f1a6-c4a7-46b7-a28d-c10961561420",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:6b7baebd-8ba3-4678-a442-3936e1f31ff7",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -3334,7 +3334,7 @@
       "resourceType" : "ValueSet",
       "text" : {
         "status" : "generated",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet </b></p><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion based on SNOMED CT International edition 01-Feb 2024</p><p>This value set contains 7 concepts</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>System</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-363679005\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/363679005\">363679005</a></td><td>http://snomed.info/sct</td><td>Imaging</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-91251008\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/91251008\">91251008</a></td><td>http://snomed.info/sct</td><td>Physical therapy procedure</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-9632001\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/9632001\">9632001</a></td><td>http://snomed.info/sct</td><td>Nursing procedure</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-15220000\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/15220000\">15220000</a></td><td>http://snomed.info/sct</td><td>Laboratory test</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-312856000\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/312856000\">312856000</a></td><td>http://snomed.info/sct</td><td>Referral to diabetes nurse</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-183545006\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/183545006\">183545006</a></td><td>http://snomed.info/sct</td><td>Orthopedic referral</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-69377005\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/69377005\">69377005</a></td><td>http://snomed.info/sct</td><td>Patient referral for rehabilitation, psychological</td></tr></table><p><b>Additional Designations and Language Displays</b></p><table class=\"codes\"><tr><td><b>Code</b></td><td><b>Fully specified name</b></td><td><b>http://terminology.hl7.org/CodeSystem/designation-usage#display</b></td><td><b>English (English, en)</b></td><td><b>French (Belgium) (fr)</b></td><td><b>Nederlands (België) (Dutch (Belgium), nl)</b></td></tr><tr><td>363679005</td><td>Imaging (procedure)</td><td>Clinical imaging</td><td>Imaging</td><td>imagerie médicale</td><td>medische beeldvorming</td></tr><tr><td>91251008</td><td>Physical therapy procedure (regime/therapy)</td><td>Physical therapy procedure</td><td>Physical therapy</td><td>kinésithérapie</td><td>kinesitherapie</td></tr><tr><td>9632001</td><td>Nursing procedure (procedure)</td><td>Nursing procedure</td><td>Nursing procedure</td><td>procédure infirmière</td><td>verpleegkundige procedure</td></tr><tr><td>15220000</td><td>Laboratory test (procedure)</td><td>Laboratory test</td><td>Laboratory test</td><td>test de laboratoire</td><td>laboratorium test</td></tr><tr><td>312856000</td><td>Referral to diabetes nurse (procedure)</td><td>Referral to diabetes nurse</td><td>Referral to diabetes nurse</td><td>Renvoi diabétique</td><td>Diabetes verwijzing</td></tr><tr><td>183545006</td><td>Orthopedic referral (procedure)</td><td>Orthopedic referral</td><td>Orthopedic referral</td><td>Renvoi orthopédique</td><td>Orthopedische verwijzing</td></tr><tr><td>69377005</td><td>Patient referral for rehabilitation, psychological (procedure)</td><td>Patient referral for rehabilitation, psychological (procedure)</td><td>Patient referral for rehabilitation, psychological</td><td>Renvoi psychologique ou orthopédagogique</td><td>Psychologische of orthopedagogische verwijzing</td></tr></table></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet </b></p><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion based on SNOMED CT International edition 01-Aug 2024</p><p>This value set contains 7 concepts</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>System</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-363679005\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/363679005\">363679005</a></td><td>http://snomed.info/sct</td><td>Imaging</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-91251008\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/91251008\">91251008</a></td><td>http://snomed.info/sct</td><td>Physical therapy procedure</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-9632001\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/9632001\">9632001</a></td><td>http://snomed.info/sct</td><td>Nursing procedure</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-15220000\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/15220000\">15220000</a></td><td>http://snomed.info/sct</td><td>Laboratory test</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-312856000\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/312856000\">312856000</a></td><td>http://snomed.info/sct</td><td>Referral to diabetes nurse</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-183545006\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/183545006\">183545006</a></td><td>http://snomed.info/sct</td><td>Orthopedic referral</td></tr><tr><td style=\"white-space:nowrap\"><a name=\"x-http://snomed.info/sct-69377005\"> </a>\u00a0\u00a0<a href=\"http://snomed.info/id/69377005\">69377005</a></td><td>http://snomed.info/sct</td><td>Patient referral for rehabilitation, psychological</td></tr></table><p><b>Additional Designations and Language Displays</b></p><table class=\"codes\"><tr><td><b>Code</b></td><td><b>Fully specified name</b></td><td><b>http://terminology.hl7.org/CodeSystem/designation-usage#display</b></td><td><b>English (English, en)</b></td><td><b>French (Belgium) (fr)</b></td><td><b>Nederlands (België) (Dutch (Belgium), nl)</b></td></tr><tr><td>363679005</td><td>Imaging (procedure)</td><td>Clinical imaging</td><td>Imaging</td><td>imagerie médicale</td><td>medische beeldvorming</td></tr><tr><td>91251008</td><td>Physical therapy procedure (regime/therapy)</td><td>Physical therapy procedure</td><td>Physical therapy</td><td>kinésithérapie</td><td>kinesitherapie</td></tr><tr><td>9632001</td><td>Nursing procedure (procedure)</td><td>Nursing procedure</td><td>Nursing procedure</td><td>procédure infirmière</td><td>verpleegkundige procedure</td></tr><tr><td>15220000</td><td>Laboratory test (procedure)</td><td>Laboratory test</td><td>Laboratory test</td><td>test de laboratoire</td><td>laboratorium test</td></tr><tr><td>312856000</td><td>Referral to diabetes nurse (procedure)</td><td>Referral to diabetes nurse</td><td>Referral to diabetes nurse</td><td>Renvoi diabétique</td><td>Diabetes verwijzing</td></tr><tr><td>183545006</td><td>Orthopedic referral (procedure)</td><td>Orthopedic referral</td><td>Orthopedic referral</td><td>Renvoi orthopédique</td><td>Orthopedische verwijzing</td></tr><tr><td>69377005</td><td>Patient referral for rehabilitation, psychological (procedure)</td><td>Patient referral for rehabilitation, psychological (procedure)</td><td>Patient referral for rehabilitation, psychological</td><td>Renvoi psychologique ou orthopédagogique</td><td>Psychologische of orthopedagogische verwijzing</td></tr></table></div>"
       },
       "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/ValueSet/be-vs-referral-category",
       "version" : "1.0.0",
@@ -3351,8 +3351,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:bcf79e01-b054-40e2-abcd-9642c8aba7eb",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:4f7d7638-b2db-47df-a4f8-5b39b482bb51",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 7,
         "offset" : 0,
         "parameter" : [{
@@ -3377,11 +3377,11 @@
         },
         {
           "name" : "used-codesystem",
-          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240201"
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240801"
         },
         {
           "name" : "version",
-          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240201"
+          "valueUri" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240801"
         }],
         "contains" : [{
           "system" : "http://snomed.info/sct",
@@ -3745,8 +3745,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:ce6f6f2a-54d9-45d0-bea0-4a53e776d6ed",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:be8935e8-e2f7-4ddc-b157-41f7c3b283f2",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -3800,7 +3800,7 @@
       "title" : "BeVSRequestNoteType",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3809,8 +3809,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:7600f884-ffce-4a3e-9118-14b0ef38bc21",
-        "timestamp" : "2024-09-24T14:42:44+00:00",
+        "identifier" : "urn:uuid:8dd5b35f-ac54-46b2-a069-afe97b233170",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -4030,7 +4030,7 @@
       "title" : "BeVSRequestedServicesNurseDetail",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -4039,8 +4039,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:d40bb1bb-274d-4a08-b250-8c5b2e0e4624",
-        "timestamp" : "2024-09-24T14:42:45+00:00",
+        "identifier" : "urn:uuid:2241b55a-3c7f-40e7-91b3-3bfccc7d3660",
+        "timestamp" : "2024-11-20T15:47:07+00:00",
         "total" : 86,
         "offset" : 0,
         "parameter" : [{
@@ -6754,7 +6754,7 @@
       "title" : "BeVSRequestedServicesNurse",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -6763,8 +6763,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:bd03d9c8-917e-4977-a7a8-6e29b11dc941",
-        "timestamp" : "2024-09-24T14:42:45+00:00",
+        "identifier" : "urn:uuid:6cb3b6b1-bd45-49d0-b408-9baf831cc1c3",
+        "timestamp" : "2024-11-20T15:47:08+00:00",
         "total" : 63,
         "offset" : 0,
         "parameter" : [{
@@ -8941,8 +8941,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:6057b4a5-f5b9-4843-a4dc-5c972352e75e",
-        "timestamp" : "2024-09-24T14:42:45+00:00",
+        "identifier" : "urn:uuid:d5f76dae-9a28-42f3-8763-484cb2bc1dc8",
+        "timestamp" : "2024-11-20T15:47:08+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -8996,7 +8996,7 @@
       "title" : "BeVSTreatmentStatusReason",
       "status" : "draft",
       "experimental" : false,
-      "date" : "2024-09-24T14:42:10+00:00",
+      "date" : "2024-11-20T15:46:25+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -9005,8 +9005,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:76d7ead0-5bec-450d-9028-19754983787b",
-        "timestamp" : "2024-09-24T14:42:45+00:00",
+        "identifier" : "urn:uuid:cd4ba203-a52a-48bc-84e9-e9e6999cabc3",
+        "timestamp" : "2024-11-20T15:47:08+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
