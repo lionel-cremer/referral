@@ -120,4 +120,4 @@ Generic: line 0, col 0, Warning - The HTML fragment 'globals-table.xhtml' is not
 /github/workspace/input/maps/StructureMap-be-map-model-referral-prescription.json: line 1, col 2246, Warning - The type BeModelReferralPrescription which maps to the canonical URL https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-model-referralprescription is not known, so the paths cannot be validated (INVALID)
 
 err = 4, warn = 51, info = 56
-IG Publisher Version: 1.6.26
+IG Publisher Version: 1.7.3
