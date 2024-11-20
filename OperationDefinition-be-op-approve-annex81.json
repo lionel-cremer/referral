@@ -11,7 +11,7 @@
   "title" : "BeOpApproveAnnex81",
   "status" : "draft",
   "kind" : "operation",
-  "date" : "2024-11-20T15:46:25+00:00",
+  "date" : "2024-11-20T15:47:02+00:00",
   "description" : "Creates an approval from an Annex81 proposal",
   "jurisdiction" : [{
     "coding" : [{

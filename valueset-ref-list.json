@@ -165,9 +165,9 @@
       "systems" : ["http://hl7.org/fhir/request-intent"],
       "uses" : {
       },
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
       "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/ValueSet/be-vs-treatment-status-reason",
