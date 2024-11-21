@@ -93,12 +93,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.20"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
       "StructureDefinition-be-annex-81.html" : "BeAnnex81",
       "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/medication-as-needed-reason",
@@ -145,8 +145,8 @@
       "uses" : {
       },
       "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/procedure-code",
@@ -218,12 +218,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.115"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
       "StructureDefinition-be-annex-81.html" : "BeAnnex81",
       "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/request-status",
@@ -299,8 +299,8 @@
       "uses" : {
       },
       "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/task-status",
@@ -315,8 +315,8 @@
       "uses" : {
       },
       "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/timing-abbreviation",
@@ -507,8 +507,8 @@
       "uses" : {
       },
       "StructureDefinition-be-organization-task.html" : "BeOrganizationTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/ValueSet/be-vs-treatment-status-reason",

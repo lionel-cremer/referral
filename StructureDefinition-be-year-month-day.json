@@ -9,7 +9,7 @@
   "version" : "1.0.0",
   "name" : "BeYearMonthDay",
   "status" : "draft",
-  "date" : "2024-11-20T15:47:02+00:00",
+  "date" : "2024-11-21T15:28:09+00:00",
   "description" : "a datetime of length 10 or empty",
   "jurisdiction" : [{
     "coding" : [{
