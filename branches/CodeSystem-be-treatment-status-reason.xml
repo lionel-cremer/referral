@@ -11,7 +11,7 @@
   <title value="BeTreatmentStatusReason"/>
   <status value="draft"/>
   <experimental value="false"/>
-  <date value="2024-11-20T15:47:02+00:00"/>
+  <date value="2024-11-21T15:28:09+00:00"/>
   <description value="Status reason for the treatment. Initially defined as supporting CodeSystem for the referral prescription."/>
   <jurisdiction>
     <coding>
