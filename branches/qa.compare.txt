@@ -1,100 +1,99 @@
-ReferralPrescription : Validation Results
+DigitalReferralPrescription : Validation Results
 =========================================
 
-err = 4, warn = 51, info = 56
+err = 73, warn = 28, info = 50
 $--
-Generated $--. FHIR version $-- for hl7.fhir.be.referral#$-- (canonical = https://www.ehealth.fgov.be/standards/fhir/referral)
- Build Errors : 8 / 22 / 0
+Generated $--. FHIR version $-- for hl7.fhir.be.drp#$-- (canonical = https://www.ehealth.fgov.be/standards/fhir/drp)
+ Build Errors : 11 / 19 / 0
+ /github/workspace/fsh-generated/resources/CodeSystem-be-cs-annex81-status-reason : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/CodeSystem-be-cs-temp-requested-service : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/CodeSystem-be-cs-temp-requested-service-detail : 0 / 7 / 1
+ /github/workspace/fsh-generated/resources/CodeSystem-be-cs-temp-requested-service-detail : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/CodeSystem-be-prescription-status-reason : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/CodeSystem-be-treatment-status-reason : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/GraphDefinition-full-referral-prescription : 0 / 2 / 1
- /github/workspace/fsh-generated/resources/ImplementationGuide-hl7.fhir.be.referral : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/ImplementationGuide-hl7.fhir.be.drp : 1 / 0 / 1
  /github/workspace/fsh-generated/resources/NamingSystem-be-ns-uhmep : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/NamingSystem-be-ns-uhmep-short : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/OperationDefinition-be-op-approve-annex81 : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/OperationDefinition-be-op-reject-annex81 : 0 / 1 / 1
  /github/workspace/fsh-generated/resources/Parameters-terminology-expansion : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/Practitioner-Requester1 : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/Practitioner-practitioner2 : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/PractitionerRole-DOCTOR-10829059004 : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/PractitionerRole-NURSE-45094508408 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Practitioner-Requester1 : 0 / 1 / 1
+ /github/workspace/fsh-generated/resources/Practitioner-practitioner2 : 0 / 1 / 1
+ /github/workspace/fsh-generated/resources/PractitionerRole-DOCTOR-10829059004 : 0 / 1 / 1
+ /github/workspace/fsh-generated/resources/PractitionerRole-DOCTOR-12009390800 : 0 / 1 / 1
+ /github/workspace/fsh-generated/resources/PractitionerRole-NURSE-45094508408 : 0 / 1 / 1
  /github/workspace/fsh-generated/resources/SearchParameter-be-sp-serviceRequest-statusReason : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/SearchParameter-be-sp-task-status-profile : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/ServiceRequest-example01-care02-colon-cleansing : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-example02-referralprescription-nursing-digestive-system-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example03-referralprescription-nursing-compressiontherapy : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example04-referralprescription-nursing-bladder-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example05-referralprescription-nursing-digestive-system-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example06-referralprescription-nursing-compression-therapy : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example09-referralprescription-nursing-woundcare : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example12-referralprescription-nursing-annex81 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-example16-referralprescription-nursing-bladder-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example24-referralprescription-nursing-non-reimbursable : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-example26-referralprescription-nursing-other : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-example32-referralprescription-nursing-chronical-psychiatric : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example2-digestive-system-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example3-compression-therapy : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example5-digestive-system-care : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example6-compression-therapy : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-uc5a-1 : 0 / 0 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-2 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-3 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p110-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p111-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p15-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p16-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p17-1 : 0 / 1 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p18-1 : 0 / 1 / 3
- /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p19-1 : 0 / 1 / 2
- /github/workspace/fsh-generated/resources/StructureDefinition-BeModelNursingPrescription : 1 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-BeModelReferralPrescription : 1 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-annex-81 : 0 / 0 / 3
+ /github/workspace/fsh-generated/resources/ServiceRequest-example01-care02-colon-cleansing : 2 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-example02-referralprescription-nursing-digestive-system-care : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example03-referralprescription-nursing-compressiontherapy : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example04-referralprescription-nursing-bladder-care : 2 / 0 / 3
+ /github/workspace/fsh-generated/resources/ServiceRequest-example05-referralprescription-nursing-digestive-system-care : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example06-referralprescription-nursing-compression-therapy : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example09-referralprescription-nursing-woundcare : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example12-referralprescription-nursing-annex81 : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example16-referralprescription-nursing-bladder-care : 2 / 0 / 3
+ /github/workspace/fsh-generated/resources/ServiceRequest-example24-referralprescription-nursing-non-reimbursable : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-example26-referralprescription-nursing-other : 3 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-example32-referralprescription-nursing-chronical-psychiatric : 3 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example2-digestive-system-care : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example3-compression-therapy : 2 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example5-digestive-system-care : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-referralprescription-nursing-example6-compression-therapy : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-uc5a-1 : 5 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-1 : 1 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-2 : 2 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh222p12-3 : 1 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p110-1 : 2 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p111-1 : 2 / 0 / 1
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p15-1 : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p16-1 : 2 / 0 / 3
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p17-1 : 2 / 0 / 4
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p18-1 : 3 / 0 / 3
+ /github/workspace/fsh-generated/resources/ServiceRequest-ucgh241p19-1 : 2 / 0 / 3
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelAnnex81 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelAssignment : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelNursingPrescription : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelOrganisationClaim : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelRadiologyPrescription : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelReferralPrescription : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-BeModelTreatmentStatus : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-annex-81 : 0 / 0 / 9
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-feedback-to-prescriber : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-latest-end-date : 0 / 1 / 1
  /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-performer-type : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-pss-info : 0 / 1 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-relevant-info : 0 / 1 / 1
  /github/workspace/fsh-generated/resources/StructureDefinition-be-ext-validity-period : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-no-contained-reference : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-organization-task : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-performer-task : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-servicerequest : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-servicerequest-nursing : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-organization-task : 0 / 0 / 3
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-performer-task : 0 / 0 / 3
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-servicerequest : 0 / 1 / 10
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-servicerequest-diagnosticimaging : 0 / 1 / 6
+ /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-servicerequest-nursing : 0 / 0 / 6
  /github/workspace/fsh-generated/resources/StructureDefinition-be-referral-task : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/StructureDefinition-be-year-month-day : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/Task-example01-care02-colon-cleansing-performer-task : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-example01-care02-colon-cleansing-referral-task : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-performer-task-1-uc5a-1 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-referral-task : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-referral-task-uc5a-1 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-ucgh222p12-1-2 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-ucgh222p12-1-2-1 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2-1 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2-2 : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-annex-81-reason-code : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-bodysite-nursing : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-performer-task-status-reason : 0 / 0 / 2
+ /github/workspace/fsh-generated/resources/Task-example01-care02-colon-cleansing-performer-task : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-example01-care02-colon-cleansing-referral-task : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-performer-task-1-uc5a-1 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-referral-task : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-referral-task-uc5a-1 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-ucgh222p12-1-2 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-ucgh222p12-1-2-1 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2-1 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/Task-ucgh222p12-2-2-2 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-annex-81-reason-code : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-annex81-status-reason : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-bodysite-nursing : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-performer-task-status-reason : 0 / 1 / 3
  /github/workspace/fsh-generated/resources/ValueSet-be-vs-prescription-status-reason : 0 / 0 / 1
  /github/workspace/fsh-generated/resources/ValueSet-be-vs-referral-category : 0 / 0 / 2
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-request-intent : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-request-note-type : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-requested-services-nurse : 0 / 0 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-requested-services-nurse-detail : 0 / 1 / 1
- /github/workspace/fsh-generated/resources/ValueSet-be-vs-task-intent : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-request-intent : 0 / 0 / 3
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-request-note-type : 2 / 0 / 2
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-requested-services-nurse : 0 / 0 / 2
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-requested-services-nurse-detail : 0 / 0 / 2
+ /github/workspace/fsh-generated/resources/ValueSet-be-vs-task-intent : 0 / 0 / 3
  /github/workspace/fsh-generated/resources/ValueSet-be-vs-treatment-status-reason : 0 / 0 / 1
- /github/workspace/input/maps/StructureMap-be-map-model-referral-prescription : 0 / 2 / 1
 </table>
 == n/a ==
-ERROR: ImplementationGuide.definition.parameter[29].value: Supressed messages file is not using the new format (see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters)
-WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource StructureDefinition/BeModelNursingPrescription.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource StructureDefinition/be-annex-81.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-ERROR: Unable to find ImplementationGuide.definition.resource.name for the resource StructureMap/be-map-model-referral-prescription.  Name is mandatory if it cannot be inferred from the resource to allow proper population of the artifact list.
-WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource StructureMap/be-map-model-referral-prescription.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/practitioner2.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Practitioner/Requester1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource ServiceRequest/ucgh222p12-2.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource ServiceRequest/ucgh222p12-3.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+ERROR: There are multiple resources with the same title [Use Case 1.2: see GitHub issue 222].  This is not allowed because it produces duplicate entries in the table of contents.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/example01-care02-colon-cleansing-performer-task.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/example01-care02-colon-cleansing-referral-task.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/performer-task-1-uc5a-1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
@@ -106,179 +105,233 @@ WARNING: Unable to find ImplementationGuide.definition.resource.description for 
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/ucgh222p12-2-2.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/ucgh222p12-2-2-1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/ucgh222p12-2-2-2.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 485, column 1181: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 808, column 965: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 747, column 904: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1279, column 904: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2354, column 904: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
-ERROR: /github/workspace/output/StructureDefinition-be-annex-81.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2886, column 904: The link 'http://hl7.org/fhir/R4/valueset-diagnostic-requests.html' for "here" cannot be resolved
+ERROR: StructureDefinition-BeModelTreatmentStatus.html: The reference * could not be resolved
+ERROR: en/StructureDefinition-BeModelTreatmentStatus-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/a at Line 331, column 363: The link '*.html' for "*" cannot be resolved
+ERROR: en/StructureDefinition-BeModelTreatmentStatus-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/a at Line 357, column 363: The link '*.html' for "*" cannot be resolved
+ERROR: en/StructureDefinition-BeModelTreatmentStatus-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/a at Line 383, column 363: The link '*.html' for "*" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 223, column 26: The link 'definitions.xml.zip' for "XML" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 228, column 26: The link 'definitions.json.zip' for "JSON" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 233, column 26: The link 'definitions.ttl.zip' for "Turtle" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 241, column 26: The link 'examples.xml.zip' for "XML" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 246, column 26: The link 'examples.json.zip' for "JSON" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/a at Line 251, column 26: The link 'examples.ttl.zip' for "Turtle" cannot be resolved
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
-WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 5: The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide
+WARNING: IG: The IG is not for the international realm, and it uses SNOMED CT, so it should fix the SCT edition in the expansion parameters
+== fsh-generated/resources/CodeSystem-be-cs-annex81-status-reason.json ==
 == fsh-generated/resources/CodeSystem-be-cs-temp-requested-service.json ==
 == fsh-generated/resources/CodeSystem-be-cs-temp-requested-service-detail.json ==
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[14].designation[0].value: value should not start or finish with whitespace 'Begeleiding indien geen zelfzorg '
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[16].designation[0].value: value should not start or finish with whitespace 'Opvolging van de patiënt die niet overstapt op zelfzorg\u00a0'
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[17].designation[0].value: value should not start or finish with whitespace 'Start insuline of GLP 1-agonist\u00a0'
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[18].designation[0].value: value should not start or finish with whitespace 'Bijkomende educatie HBA1C>7.5\u00a0'
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[19].designation[0].value: value should not start or finish with whitespace 'Bijkomende educatie omschakeling van 1 naar 2 injecties\u00a0'
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[20].designation[0].value: value should not start or finish with whitespace 'Educatie bij patiënten met orale medicatie\u00a0'
-WARNING: CodeSystem/be-cs-temp-requested-service-detail: CodeSystem.concept[21].designation[0].value: value should not start or finish with whitespace 'Educatie materiaal\u00a0'
 == fsh-generated/resources/CodeSystem-be-prescription-status-reason.json ==
 == fsh-generated/resources/CodeSystem-be-treatment-status-reason.json ==
-== fsh-generated/resources/GraphDefinition-full-referral-prescription.json ==
-WARNING: GraphDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/referral/GraphDefinition/full-referral-prescription'): The resource needed to modified during loading to apply common headers version=1.0.0, copyright=null, jurisdiction, publisher=null but this isn't possible for the type GraphDefinition because version conversion isn't working completely
-WARNING: GraphDefinition/full-referral-prescription: GraphDefinition: Constraint failed: gdf-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
-== fsh-generated/resources/ImplementationGuide-hl7.fhir.be.referral.json ==
+== fsh-generated/resources/ImplementationGuide-hl7.fhir.be.drp.json ==
+ERROR: ImplementationGuide/hl7.fhir.be.drp: ImplementationGuide.definition.extension[29].url: No definition could be found for URL value 'http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters'
 == fsh-generated/resources/NamingSystem-be-ns-uhmep.json ==
 == fsh-generated/resources/NamingSystem-be-ns-uhmep-short.json ==
-== fsh-generated/resources/OperationDefinition-be-op-approve-annex81.json ==
-WARNING: OperationDefinition/be-op-approve-annex81: OperationDefinition: Constraint failed: opd-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
-== fsh-generated/resources/OperationDefinition-be-op-reject-annex81.json ==
-WARNING: OperationDefinition/be-op-reject-annex81: OperationDefinition: Constraint failed: opd-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
 == fsh-generated/resources/Parameters-terminology-expansion.json ==
 == fsh-generated/resources/Practitioner-Requester1.json ==
+WARNING: Practitioner/Requester1: Practitioner.meta.profile[0]: There are multiple different potential matches for the url 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '2.1.2', found versions: 2.0.0, 2.1.2. Suggested fix: change the canonical reference from 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner' to 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner|2.1.2'
 == fsh-generated/resources/Practitioner-practitioner2.json ==
+WARNING: Practitioner/practitioner2: Practitioner.meta.profile[0]: There are multiple different potential matches for the url 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '2.1.2', found versions: 2.0.0, 2.1.2. Suggested fix: change the canonical reference from 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner' to 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitioner|2.1.2'
 == fsh-generated/resources/PractitionerRole-DOCTOR-10829059004.json ==
+WARNING: PractitionerRole/DOCTOR-10829059004: PractitionerRole.meta.profile[0]: There are multiple different potential matches for the url 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '2.1.2', found versions: 2.0.0, 2.1.2. Suggested fix: change the canonical reference from 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole' to 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole|2.1.2'
+== fsh-generated/resources/PractitionerRole-DOCTOR-12009390800.json ==
+WARNING: PractitionerRole/DOCTOR-12009390800: PractitionerRole.meta.profile[0]: There are multiple different potential matches for the url 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '2.1.2', found versions: 2.0.0, 2.1.2. Suggested fix: change the canonical reference from 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole' to 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole|2.1.2'
 == fsh-generated/resources/PractitionerRole-NURSE-45094508408.json ==
+WARNING: PractitionerRole/NURSE-45094508408: PractitionerRole.meta.profile[0]: There are multiple different potential matches for the url 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '2.1.2', found versions: 2.0.0, 2.1.2. Suggested fix: change the canonical reference from 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole' to 'https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole|2.1.2'
 == fsh-generated/resources/SearchParameter-be-sp-serviceRequest-statusReason.json ==
-WARNING: SearchParameter/be-sp-serviceRequest-statusReason: SearchParameter: Constraint failed: spd-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
-== fsh-generated/resources/SearchParameter-be-sp-task-status-profile.json ==
-WARNING: SearchParameter/be-sp-task-status-profile: SearchParameter: Constraint failed: spd-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
+WARNING: SearchParameter/be-sp-serviceRequest-statusReason: SearchParameter: Constraint failed: spd-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation (name.matches('[A-Z]([A-Za-z0-9_]){0,254}'))'
 == fsh-generated/resources/ServiceRequest-example01-care02-colon-cleansing.json ==
-INFORMATION: ServiceRequest/example01-care02-colon-cleansing: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
+ERROR: ServiceRequest/example01-care02-colon-cleansing: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example01-care02-colon-cleansing: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example02-referralprescription-nursing-digestive-system-care.json ==
-INFORMATION: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example02-referralprescription-nursing-digestive-system-care: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example03-referralprescription-nursing-compressiontherapy.json ==
-INFORMATION: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example03-referralprescription-nursing-compressiontherapy: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example04-referralprescription-nursing-bladder-care.json ==
-INFORMATION: ServiceRequest/example04-referralprescription-nursing-bladder-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example04-referralprescription-nursing-bladder-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example04-referralprescription-nursing-bladder-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example04-referralprescription-nursing-bladder-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example04-referralprescription-nursing-bladder-care: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example05-referralprescription-nursing-digestive-system-care.json ==
-INFORMATION: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example05-referralprescription-nursing-digestive-system-care: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example06-referralprescription-nursing-compression-therapy.json ==
-INFORMATION: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example06-referralprescription-nursing-compression-therapy: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example09-referralprescription-nursing-woundcare.json ==
-INFORMATION: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example09-referralprescription-nursing-woundcare: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example12-referralprescription-nursing-annex81.json ==
-INFORMATION: ServiceRequest/example12-referralprescription-nursing-annex81: ServiceRequest.code: Reference to draft CodeSystem https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-cs-temp-requested-service|1.0.0
+ERROR: ServiceRequest/example12-referralprescription-nursing-annex81: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example12-referralprescription-nursing-annex81: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example16-referralprescription-nursing-bladder-care.json ==
-INFORMATION: ServiceRequest/example16-referralprescription-nursing-bladder-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example16-referralprescription-nursing-bladder-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example16-referralprescription-nursing-bladder-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example16-referralprescription-nursing-bladder-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example16-referralprescription-nursing-bladder-care: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example24-referralprescription-nursing-non-reimbursable.json ==
-INFORMATION: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example24-referralprescription-nursing-non-reimbursable: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example26-referralprescription-nursing-other.json ==
-INFORMATION: ServiceRequest/example26-referralprescription-nursing-other: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
+ERROR: ServiceRequest/example26-referralprescription-nursing-other: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example26-referralprescription-nursing-other: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example26-referralprescription-nursing-other: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-example32-referralprescription-nursing-chronical-psychiatric.json ==
-INFORMATION: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/example32-referralprescription-nursing-chronical-psychiatric: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-referralprescription-nursing-example2-digestive-system-care.json ==
-INFORMATION: ServiceRequest/referralprescription-nursing-example2-digestive-system-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/referralprescription-nursing-example2-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/referralprescription-nursing-example2-digestive-system-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/referralprescription-nursing-example2-digestive-system-care: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/referralprescription-nursing-example2-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 == fsh-generated/resources/ServiceRequest-referralprescription-nursing-example3-compression-therapy.json ==
-INFORMATION: ServiceRequest/referralprescription-nursing-example3-compression-therapy: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
+ERROR: ServiceRequest/referralprescription-nursing-example3-compression-therapy: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/referralprescription-nursing-example3-compression-therapy: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-referralprescription-nursing-example5-digestive-system-care.json ==
-INFORMATION: ServiceRequest/referralprescription-nursing-example5-digestive-system-care: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/referralprescription-nursing-example5-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/referralprescription-nursing-example5-digestive-system-care: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/referralprescription-nursing-example5-digestive-system-care: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/referralprescription-nursing-example5-digestive-system-care: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 == fsh-generated/resources/ServiceRequest-referralprescription-nursing-example6-compression-therapy.json ==
-INFORMATION: ServiceRequest/referralprescription-nursing-example6-compression-therapy: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/referralprescription-nursing-example6-compression-therapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ServiceRequest/referralprescription-nursing-example6-compression-therapy: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/referralprescription-nursing-example6-compression-therapy: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/referralprescription-nursing-example6-compression-therapy: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 == fsh-generated/resources/ServiceRequest-uc5a-1.json ==
-INFORMATION: ServiceRequest/uc5a-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/uc5a-1: ServiceRequest.bodySite[0].extension[0].value.ofType(Coding).code: The code '419161000' is valid but is not active
+ERROR: ServiceRequest/uc5a-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/uc5a-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/uc5a-1: ServiceRequest.orderDetail[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/uc5a-1: ServiceRequest.reasonCode[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/uc5a-1: ServiceRequest.bodySite[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh222p12-1.json ==
-INFORMATION: ServiceRequest/ucgh222p12-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh222p12-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh222p12-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh222p12-2.json ==
-INFORMATION: ServiceRequest/ucgh222p12-2: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh222p12-2: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh222p12-2: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh222p12-2: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh222p12-3.json ==
-INFORMATION: ServiceRequest/ucgh222p12-3: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh222p12-3: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh222p12-3: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh241p110-1.json ==
-INFORMATION: ServiceRequest/ucgh241p110-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh241p110-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p110-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p110-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh241p111-1.json ==
-INFORMATION: ServiceRequest/ucgh241p111-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh241p111-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p111-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p111-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh241p15-1.json ==
-INFORMATION: ServiceRequest/ucgh241p15-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh241p15-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p15-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p15-1: ServiceRequest.note[0].extension[0].value.ofType(CodeableConcept): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh241p16-1.json ==
-INFORMATION: ServiceRequest/ucgh241p16-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh241p16-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p16-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p16-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ServiceRequest-ucgh241p17-1.json ==
-INFORMATION: ServiceRequest/ucgh241p17-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/ucgh241p17-1: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
-WARNING: ServiceRequest/ucgh241p17-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p17-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p17-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/ucgh241p17-1: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 == fsh-generated/resources/ServiceRequest-ucgh241p18-1.json ==
-INFORMATION: ServiceRequest/ucgh241p18-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-INFORMATION: ServiceRequest/ucgh241p18-1: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
-WARNING: ServiceRequest/ucgh241p18-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p18-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p18-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p18-1: ServiceRequest.orderDetail[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+INFORMATION: ServiceRequest/ucgh241p18-1: ServiceRequest.occurrence.ofType(Timing).repeat.bounds.ofType(Period): This element does not match any known slice defined in the profile https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 == fsh-generated/resources/ServiceRequest-ucgh241p19-1.json ==
-INFORMATION: ServiceRequest/ucgh241p19-1: ServiceRequest.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
-WARNING: ServiceRequest/ucgh241p19-1: ServiceRequest.reasonCode[0].coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+ERROR: ServiceRequest/ucgh241p19-1: ServiceRequest.category[0]: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ServiceRequest/ucgh241p19-1: ServiceRequest.code: Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+== fsh-generated/resources/StructureDefinition-BeModelAnnex81.json ==
+== fsh-generated/resources/StructureDefinition-BeModelAssignment.json ==
 == fsh-generated/resources/StructureDefinition-BeModelNursingPrescription.json ==
-ERROR: StructureDefinition/BeModelNursingPrescription: StructureDefinition.snapshot: Constraint failed: sdf-3: 'Each element definition in a snapshot must have a formal definition and cardinalities'
+== fsh-generated/resources/StructureDefinition-BeModelOrganisationClaim.json ==
+== fsh-generated/resources/StructureDefinition-BeModelRadiologyPrescription.json ==
 == fsh-generated/resources/StructureDefinition-BeModelReferralPrescription.json ==
-ERROR: StructureDefinition/BeModelReferralPrescription: StructureDefinition.snapshot: Constraint failed: sdf-3: 'Each element definition in a snapshot must have a formal definition and cardinalities'
+== fsh-generated/resources/StructureDefinition-BeModelTreatmentStatus.json ==
 == fsh-generated/resources/StructureDefinition-be-annex-81.json ==
-INFORMATION: StructureDefinition/be-annex-81: StructureDefinition.snapshot.element[67].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-cs-temp-requested-service|1.0.0
-INFORMATION: StructureDefinition/be-annex-81: StructureDefinition.differential.element[16].pattern.ofType(CodeableConcept): Reference to draft CodeSystem https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-cs-temp-requested-service|1.0.0
+INFORMATION: StructureDefinition.snapshot.element[10].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.snapshot.element[88].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[91].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#3.1.0), 3.0.0 (hl7.terminology.r4#6.0.2)
+INFORMATION: StructureDefinition.differential.element[4].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.differential.element[27].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition/be-annex-81: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.2.0 is deprecated
+== fsh-generated/resources/StructureDefinition-be-ext-feedback-to-prescriber.json ==
 == fsh-generated/resources/StructureDefinition-be-ext-latest-end-date.json ==
-WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-ext-latest-end-date'): The Implementation Guide contains no examples for this extension
 == fsh-generated/resources/StructureDefinition-be-ext-performer-type.json ==
+== fsh-generated/resources/StructureDefinition-be-ext-pss-info.json ==
+== fsh-generated/resources/StructureDefinition-be-ext-relevant-info.json ==
 == fsh-generated/resources/StructureDefinition-be-ext-validity-period.json ==
-== fsh-generated/resources/StructureDefinition-be-no-contained-reference.json ==
 == fsh-generated/resources/StructureDefinition-be-organization-task.json ==
+INFORMATION: StructureDefinition.snapshot.element[39].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-organization to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.differential.element[10].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-organization to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
 == fsh-generated/resources/StructureDefinition-be-performer-task.json ==
+INFORMATION: StructureDefinition.snapshot.element[39].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.differential.element[13].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
 == fsh-generated/resources/StructureDefinition-be-referral-servicerequest.json ==
-WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-referral-servicerequest'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.snapshot.element[12].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.snapshot.element[65].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-patient to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[70].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[72].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[73].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#3.1.0), 3.0.0 (hl7.terminology.r4#6.0.2)
+INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.differential.element[24].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-patient to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.differential.element[27].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.differential.element[29].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest'): The Implementation Guide contains no examples for this profile
+== fsh-generated/resources/StructureDefinition-be-referral-servicerequest-diagnosticimaging.json ==
+INFORMATION: StructureDefinition.snapshot.element[12].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.snapshot.element[76].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-patient to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[81].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[83].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[84].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#3.1.0), 3.0.0 (hl7.terminology.r4#6.0.2)
+WARNING: StructureDefinition.where(url = 'https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-diagnosticimaging'): The Implementation Guide contains no examples for this profile
 == fsh-generated/resources/StructureDefinition-be-referral-servicerequest-nursing.json ==
+INFORMATION: StructureDefinition.snapshot.element[12].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/request-statusReason to 5.2.0 from choices of 4.0.1 (hl7.fhir.r4.core#4.0.1), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
+INFORMATION: StructureDefinition.snapshot.element[84].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-patient to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[114].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[116].type[0].targetProfile[0]: Pinned the version of https://www.ehealth.fgov.be/standards/fhir/core/StructureDefinition/be-practitionerrole to 2.1.2 from choices of 2.0.0 (hl7.fhir.be.core#2.0.0), 2.1.2 (hl7.fhir.be.core#2.1.2)
+INFORMATION: StructureDefinition.snapshot.element[117].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType to 3.0.0 from choices of 2.0.0 (hl7.terminology.r4#3.1.0), 3.0.0 (hl7.terminology.r4#6.0.2)
 == fsh-generated/resources/StructureDefinition-be-referral-task.json ==
-== fsh-generated/resources/StructureDefinition-be-year-month-day.json ==
 == fsh-generated/resources/Task-example01-care02-colon-cleansing-performer-task.json ==
-INFORMATION: Task/example01-care02-colon-cleansing-performer-task: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-example01-care02-colon-cleansing-referral-task.json ==
-INFORMATION: Task/example01-care02-colon-cleansing-referral-task: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-performer-task-1-uc5a-1.json ==
-INFORMATION: Task/performer-task-1-uc5a-1: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-referral-task.json ==
-INFORMATION: Task/referral-task: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-referral-task-uc5a-1.json ==
-INFORMATION: Task/referral-task-uc5a-1: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-ucgh222p12-1-2.json ==
-INFORMATION: Task/ucgh222p12-1-2: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-ucgh222p12-1-2-1.json ==
-INFORMATION: Task/ucgh222p12-1-2-1: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-ucgh222p12-2-2.json ==
-INFORMATION: Task/ucgh222p12-2-2: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-ucgh222p12-2-2-1.json ==
-INFORMATION: Task/ucgh222p12-2-2-1: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/Task-ucgh222p12-2-2-2.json ==
-INFORMATION: Task/ucgh222p12-2-2-2: Task.intent: Reference to draft CodeSystem http://hl7.org/fhir/request-intent|4.0.1
 == fsh-generated/resources/ValueSet-be-vs-annex-81-reason-code.json ==
+INFORMATION: ValueSet/be-vs-annex-81-reason-code: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system is not known, and no terminology service supports it
+ERROR: ValueSet.where(id = 'be-vs-annex-81-reason-code'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ValueSet.where(id = 'be-vs-annex-81-reason-code'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+== fsh-generated/resources/ValueSet-be-vs-annex81-status-reason.json ==
 == fsh-generated/resources/ValueSet-be-vs-bodysite-nursing.json ==
-WARNING: ValueSet/be-vs-bodysite-nursing: ValueSet.compose.include[0].concept[16]: The code '30547001' is not valid in the system http://snomed.info/sct version http://snomed.info/sct/11000172109 (30547001)
+INFORMATION: ValueSet/be-vs-bodysite-nursing: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system is not known, and no terminology service supports it
+ERROR: ValueSet.where(id = 'be-vs-bodysite-nursing'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ValueSet.where(id = 'be-vs-bodysite-nursing'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ValueSet-be-vs-performer-task-status-reason.json ==
+WARNING: ValueSet/be-vs-performer-task-status-reason: ValueSet.compose.include[0]: There are multiple different potential matches for the url 'http://terminology.hl7.org/CodeSystem/v3-ActReason'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.1.0', found versions: 2.1.0, 3.1.0. Suggested fix: change the canonical reference from 'http://terminology.hl7.org/CodeSystem/v3-ActReason' to 'http://terminology.hl7.org/CodeSystem/v3-ActReason|3.1.0'
+INFORMATION: ValueSet/be-vs-performer-task-status-reason: ValueSet.compose.include[0].concept[1]: The display 'Out of Stock' is not valid in the Code system 'Out of Stock'. Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 INFORMATION: ValueSet/be-vs-performer-task-status-reason: ValueSet.compose.include[0]: This include has some concepts with displays and some without - check that this is what is intended
 == fsh-generated/resources/ValueSet-be-vs-prescription-status-reason.json ==
 == fsh-generated/resources/ValueSet-be-vs-referral-category.json ==
-INFORMATION: ValueSet/be-vs-referral-category: ValueSet.compose.include[0]: This SNOMED-CT based include has some concepts with semantic tags (FSN terms) and some without (preferred terms) - check that this is what is intended (examples for FSN: [Patient referral for rehabilitation, psychological (procedure)] and examples for no FSN: [Imaging, Physical therapy procedure, Nursing procedure, Laboratory test, Referral to diabetes nurse])
 == fsh-generated/resources/ValueSet-be-vs-request-intent.json ==
 == fsh-generated/resources/ValueSet-be-vs-request-note-type.json ==
+INFORMATION: ValueSet/be-vs-request-note-type: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system is not known, and no terminology service supports it
+ERROR: ValueSet.where(id = 'be-vs-request-note-type'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
+ERROR: ValueSet.where(id = 'be-vs-request-note-type'): Error from https://apps.health.belgium.be/ontoserver/fhir: Can not determine authorisation; no credentials were provided.
 == fsh-generated/resources/ValueSet-be-vs-requested-services-nurse.json ==
+INFORMATION: ValueSet/be-vs-requested-services-nurse: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system is not known, and no terminology service supports it
 == fsh-generated/resources/ValueSet-be-vs-requested-services-nurse-detail.json ==
-WARNING: ValueSet/be-vs-requested-services-nurse-detail: ValueSet.compose.include[1].concept[27]: The code '37318803' is not valid in the system http://snomed.info/sct version http://snomed.info/sct/11000172109 (37318803)
+INFORMATION: ValueSet/be-vs-requested-services-nurse-detail: ValueSet.compose.include[1]: The concepts in the value set include have not been validated because the code system is not known, and no terminology service supports it
 == fsh-generated/resources/ValueSet-be-vs-task-intent.json ==
 == fsh-generated/resources/ValueSet-be-vs-treatment-status-reason.json ==
-== input/maps/StructureMap-be-map-model-referral-prescription.json ==
-WARNING: StructureMap/be-map-model-referral-prescription: StructureMap: Constraint failed: smp-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation'
-WARNING: StructureMap/be-map-model-referral-prescription: StructureMap.group[0].input[0]: The type BeModelReferralPrescription which maps to the canonical URL https://www.ehealth.fgov.be/standards/fhir/referral/StructureDefinition/be-model-referralprescription is not known, so the paths cannot be validated

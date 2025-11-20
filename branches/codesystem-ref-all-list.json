@@ -71,6 +71,7 @@
       "uses" : {
       },
       "ValueSet-be-vs-task-intent.html" : "BeVSTaskIntent",
+      "http://hl7.org/fhir/R4/valueset-task-intent.html" : "TaskIntent",
       "ValueSet-be-vs-request-intent.html" : "BeVSRequestIntent",
       "http://hl7.org/fhir/R4/valueset-request-intent.html" : "RequestIntent"
     },
@@ -99,15 +100,16 @@
       "http://hl7.org/fhir/R4/valueset-request-status.html" : "RequestStatus"
     },
     {
-      "url" : "http://hl7.org/fhir/resource-types",
+      "url" : "http://hl7.org/fhir/task-intent",
       "version" : "4.0.1",
-      "status" : "active",
-      "name" : "ResourceType",
-      "title" : "ResourceType",
-      "description" : "One of the resource types defined as part of this version of FHIR.",
+      "status" : "draft",
+      "name" : "TaskIntent",
+      "title" : "TaskIntent",
+      "description" : "Distinguishes whether the task is a proposal, plan or full order.",
+      "oids" : ["2.16.840.1.113883.4.642.4.1241"],
       "uses" : {
       },
-      "http://hl7.org/fhir/R4/valueset-resource-types.html" : "ResourceType"
+      "http://hl7.org/fhir/R4/valueset-task-intent.html" : "TaskIntent"
     },
     {
       "url" : "http://hl7.org/fhir/task-status",
@@ -131,24 +133,24 @@
       "oids" : ["2.16.840.1.113883.6.96"],
       "uses" : {
       },
-      "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
+      "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
+      "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
+      "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
+      "ValueSet-be-vs-requested-services-nurse.html" : "BeVSRequestedServicesNurse",
+      "ValueSet-be-vs-annex-81-reason-code.html" : "BeVSAnnex81ReasonCode",
+      "ValueSet-be-vs-request-note-type.html" : "BeVSRequestNoteType",
+      "ValueSet-be-vs-bodysite-nursing.html" : "Body Site",
+      "ValueSet-be-vs-referral-category.html" : "BeReferralCategory",
       "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
       "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-      "ValueSet-be-vs-requested-services-nurse.html" : "BeVSRequestedServicesNurse",
-      "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
-      "ValueSet-be-vs-request-note-type.html" : "BeVSRequestNoteType",
-      "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
-      "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
-      "ValueSet-be-vs-annex-81-reason-code.html" : "BeVSAnnex81ReasonCode",
-      "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
       "ValueSet-be-vs-requested-services-nurse-detail.html" : "BeVSRequestedServicesNurseDetail",
-      "ValueSet-be-vs-referral-category.html" : "BeReferralCategory",
-      "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
-      "ValueSet-be-vs-bodysite-nursing.html" : "Body Site"
+      "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
+      "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
+      "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes"
     },
     {
       "url" : "http://terminology.hl7.org/CodeSystem/v2-0203",
-      "version" : "4.0.0",
+      "version" : "5.0.0",
       "status" : "active",
       "name" : "IdentifierType",
       "title" : "identifierType",
@@ -192,7 +194,7 @@
       "oids" : ["2.16.840.1.113883.5.111"],
       "uses" : {
       },
-      "http://terminology.hl7.org/6.0.2/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+      "http://terminology.hl7.org/7.0.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
     },
     {
       "url" : "http://terminology.hl7.org/CodeSystem/v3-TimingEvent",
@@ -227,48 +229,59 @@
       "description" : "healthcare party in Belgium.",
       "uses" : {
       },
-      "https://build.fhir.org/ig/hl7-be/core/ValueSet-be-vs-cd-hcparty.html" : "BeVSCdHcParty"
+      "https://www.ehealth.fgov.be/standards/fhir/core/2.1.2/ValueSet-be-vs-cd-hcparty.html" : "BeVSCdHcParty"
     },
     {
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-cs-temp-requested-service",
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-cs-annex81-status-reason",
+      "version" : "1.0.0",
+      "status" : "draft",
+      "name" : "BeCSAnnex81StatusReason",
+      "title" : "BeCSAnnex81StatusReason",
+      "description" : "DEMONSTRATIVE EXAMPLE - Status reason for the Annex 81",
+      "uses" : {
+      },
+      "ValueSet-be-vs-annex81-status-reason.html" : "BeVSAnnex81StatusReason"
+    },
+    {
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-cs-temp-requested-service",
       "version" : "1.0.0",
       "status" : "draft",
       "name" : "BeTempRequestedService",
       "title" : "BeTempRequestedService",
-      "description" : "Temporary codes for indicating services that can be requested from a Nurse",
+      "description" : "DEMONSTRATIVE EXAMPLE - Temporary codes for indicating services that can be requested from a Nurse",
       "uses" : {
       },
       "ValueSet-be-vs-requested-services-nurse.html" : "BeVSRequestedServicesNurse"
     },
     {
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-cs-temp-requested-service-detail",
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-cs-temp-requested-service-detail",
       "version" : "1.0.0",
       "status" : "draft",
       "name" : "BeTempRequestedServiceDetail",
       "title" : "BeTempRequestedServiceDetail",
-      "description" : "Temporary codes for indicating service details that can be requested from a Nurse",
+      "description" : "DEMONSTRATIVE EXAMPLE - Temporary codes for indicating service details that can be requested from a Nurse",
       "uses" : {
       },
       "ValueSet-be-vs-requested-services-nurse-detail.html" : "BeVSRequestedServicesNurseDetail"
     },
     {
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-prescription-status-reason",
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-prescription-status-reason",
       "version" : "1.0.0",
       "status" : "draft",
       "name" : "BePrescriptionStatusReason",
       "title" : "BePrescriptionStatusReason",
-      "description" : "Status reason for the prescription. Initially defined as supporting CodeSystem for the referral prescription.",
+      "description" : "DEMONSTRATIVE EXAMPLE - Status reason for the prescription. Initially defined as supporting CodeSystem for the referral prescription.",
       "uses" : {
       },
       "ValueSet-be-vs-prescription-status-reason.html" : "BeVSPrescriptionStatusReason"
     },
     {
-      "url" : "https://www.ehealth.fgov.be/standards/fhir/referral/CodeSystem/be-treatment-status-reason",
+      "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-treatment-status-reason",
       "version" : "1.0.0",
       "status" : "draft",
       "name" : "BeTreatmentStatusReason",
       "title" : "BeTreatmentStatusReason",
-      "description" : "Status reason for the treatment. Initially defined as supporting CodeSystem for the referral prescription.",
+      "description" : "DEMONSTRATIVE EXAMPLE - Status reason for the treatment. Initially defined as supporting CodeSystem for the referral prescription.",
       "uses" : {
       },
       "ValueSet-be-vs-treatment-status-reason.html" : "BeVSTreatmentStatusReason"
