@@ -2,6 +2,7 @@
 
 <Parameters xmlns="http://hl7.org/fhir">
   <id value="terminology-expansion"/>
+  <language value="en"/>
   <parameter>
     <name value="includeDesignations"/>
     <valueBoolean value="true"/>
