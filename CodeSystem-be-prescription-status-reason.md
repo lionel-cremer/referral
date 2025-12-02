@@ -32,7 +32,7 @@ DEMONSTRATIVE EXAMPLE - Status reason for the prescription. Initially defined as
   "title" : "BePrescriptionStatusReason",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-12-02T09:08:53+00:00",
+  "date" : "2025-12-02T09:15:06+00:00",
   "publisher" : "eHealth Platform",
   "contact" : [
     {

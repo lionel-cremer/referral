@@ -40,7 +40,7 @@ Other representations of profile: [CSV](StructureDefinition-be-referral-servicer
   "version" : "1.0.0",
   "name" : "BeReferralServiceRequestNursing",
   "status" : "active",
-  "date" : "2025-12-02T09:08:53+00:00",
+  "date" : "2025-12-02T09:15:06+00:00",
   "publisher" : "eHealth Platform",
   "contact" : [
     {

@@ -49,7 +49,7 @@ Other representations of profile: [CSV](StructureDefinition-be-ext-performer-typ
   "name" : "BePerformerType",
   "title" : "BePerformerType",
   "status" : "active",
-  "date" : "2025-12-02T09:08:53+00:00",
+  "date" : "2025-12-02T09:15:06+00:00",
   "publisher" : "eHealth Platform",
   "contact" : [
     {
