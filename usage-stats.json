@@ -114,10 +114,6 @@
         "title": "BeReferralServiceRequest"
       },
       {
-        "url": "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-diagnosticimaging",
-        "title": "BeReferralServiceRequestDiagnosticImaging"
-      },
-      {
         "url": "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing",
         "title": "BeReferralServiceRequestNursing"
       }

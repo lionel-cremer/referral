@@ -70,10 +70,10 @@
       "oids" : ["2.16.840.1.113883.4.642.4.114"],
       "uses" : {
       },
+      "http://hl7.org/fhir/R4/valueset-request-intent.html" : "RequestIntent",
       "ValueSet-be-vs-task-intent.html" : "BeVSTaskIntent",
       "http://hl7.org/fhir/R4/valueset-task-intent.html" : "TaskIntent",
-      "ValueSet-be-vs-request-intent.html" : "BeVSRequestIntent",
-      "http://hl7.org/fhir/R4/valueset-request-intent.html" : "RequestIntent"
+      "ValueSet-be-vs-request-intent.html" : "BeVSRequestIntent"
     },
     {
       "url" : "http://hl7.org/fhir/request-priority",
@@ -134,19 +134,19 @@
       "uses" : {
       },
       "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
-      "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
-      "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
-      "ValueSet-be-vs-requested-services-nurse.html" : "BeVSRequestedServicesNurse",
-      "ValueSet-be-vs-annex-81-reason-code.html" : "BeVSAnnex81ReasonCode",
-      "ValueSet-be-vs-request-note-type.html" : "BeVSRequestNoteType",
-      "ValueSet-be-vs-bodysite-nursing.html" : "Body Site",
       "ValueSet-be-vs-referral-category.html" : "BeReferralCategory",
-      "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
       "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+      "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
+      "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+      "ValueSet-be-vs-requested-services-nurse.html" : "BeVSRequestedServicesNurse",
+      "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
+      "ValueSet-be-vs-bodysite-nursing.html" : "Body Site",
+      "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
+      "ValueSet-be-vs-annex-81-reason-code.html" : "BeVSAnnex81ReasonCode",
       "ValueSet-be-vs-requested-services-nurse-detail.html" : "BeVSRequestedServicesNurseDetail",
       "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
       "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
-      "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes"
+      "ValueSet-be-vs-request-note-type.html" : "BeVSRequestNoteType"
     },
     {
       "url" : "http://terminology.hl7.org/CodeSystem/v2-0203",
@@ -245,7 +245,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-cs-temp-requested-service",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeTempRequestedService",
       "title" : "BeTempRequestedService",
       "description" : "DEMONSTRATIVE EXAMPLE - Temporary codes for indicating services that can be requested from a Nurse",
@@ -256,7 +256,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-cs-temp-requested-service-detail",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeTempRequestedServiceDetail",
       "title" : "BeTempRequestedServiceDetail",
       "description" : "DEMONSTRATIVE EXAMPLE - Temporary codes for indicating service details that can be requested from a Nurse",
@@ -267,7 +267,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-prescription-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BePrescriptionStatusReason",
       "title" : "BePrescriptionStatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Status reason for the prescription. Initially defined as supporting CodeSystem for the referral prescription.",
@@ -278,7 +278,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/CodeSystem/be-treatment-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeTreatmentStatusReason",
       "title" : "BeTreatmentStatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Status reason for the treatment. Initially defined as supporting CodeSystem for the referral prescription.",

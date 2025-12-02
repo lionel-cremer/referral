@@ -9,9 +9,29 @@
   <version value="1.0.0"/>
   <name value="BeVSPrescriptionStatusReason"/>
   <title value="BeVSPrescriptionStatusReason"/>
-  <status value="draft"/>
+  <status value="active"/>
   <experimental value="false"/>
-  <date value="2025-11-20T14:16:37+00:00"/>
+  <date value="2025-12-02T09:08:53+00:00"/>
+  <publisher value="eHealth Platform"/>
+  <contact>
+    <name value="eHealth Platform"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.ehealth.fgov.be/standards/fhir"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="Message Structure eHealth"/>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+      <use value="work"/>
+    </telecom>
+  </contact>
   <description value="DEMONSTRATIVE EXAMPLE - Reasons for the status of the prescription"/>
   <jurisdiction>
     <coding>

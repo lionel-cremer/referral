@@ -12,8 +12,28 @@
   "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/BeModelOrganisationClaim",
   "version" : "1.0.0",
   "name" : "BeModelOrganisationClaim",
-  "status" : "draft",
-  "date" : "2025-11-20T14:16:37+00:00",
+  "status" : "active",
+  "date" : "2025-12-02T09:08:53+00:00",
+  "publisher" : "eHealth Platform",
+  "contact" : [{
+    "name" : "eHealth Platform",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.ehealth.fgov.be/standards/fhir"
+    },
+    {
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net"
+    }]
+  },
+  {
+    "name" : "Message Structure eHealth",
+    "telecom" : [{
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net",
+      "use" : "work"
+    }]
+  }],
   "description" : "Information of a claim of an organisation to have the prescription fulfilled.",
   "jurisdiction" : [{
     "coding" : [{

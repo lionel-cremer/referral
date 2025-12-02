@@ -91,13 +91,6 @@
     "name" : "BeModelOrganisationClaim"
   },
   {
-    "id" : "BeModelRadiologyPrescription",
-    "type" : "StructureDefinition",
-    "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/BeModelRadiologyPrescription",
-    "version" : "1.0.0",
-    "name" : "BeModelRadiologyPrescription"
-  },
-  {
     "id" : "BeModelReferralPrescription",
     "type" : "StructureDefinition",
     "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/BeModelReferralPrescription",
@@ -180,13 +173,6 @@
     "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest",
     "version" : "1.0.0",
     "name" : "BeReferralServiceRequest"
-  },
-  {
-    "id" : "be-referral-servicerequest-diagnosticimaging",
-    "type" : "StructureDefinition",
-    "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-diagnosticimaging",
-    "version" : "1.0.0",
-    "name" : "BeReferralServiceRequestDiagnosticImaging"
   },
   {
     "id" : "be-referral-servicerequest-nursing",

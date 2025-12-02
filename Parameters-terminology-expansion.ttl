@@ -9,7 +9,6 @@
 <https://www.ehealth.fgov.be/standards/fhir/drp/Parameters/terminology-expansion> a fhir:Parameters ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:id [ fhir:v "terminology-expansion"] ; # 
-  fhir:language [ fhir:v "en"] ; # 
   fhir:parameter ( [
      fhir:name [ fhir:v "includeDesignations" ] ;
      fhir:value [

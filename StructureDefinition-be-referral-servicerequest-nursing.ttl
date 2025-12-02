@@ -19,8 +19,26 @@
   ] ; # 
   fhir:version [ fhir:v "1.0.0"] ; # 
   fhir:name [ fhir:v "BeReferralServiceRequestNursing"] ; # 
-  fhir:status [ fhir:v "draft"] ; # 
-  fhir:date [ fhir:v "2025-11-20T14:16:37+00:00"^^xsd:dateTime] ; # 
+  fhir:status [ fhir:v "active"] ; # 
+  fhir:date [ fhir:v "2025-12-02T09:08:53+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "eHealth Platform"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "eHealth Platform" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.ehealth.fgov.be/standards/fhir" ]
+     ] [
+       fhir:system [ fhir:v "email" ] ;
+       fhir:value [ fhir:v "support@be-ehealth-standards.atlassian.net" ]
+     ] )
+  ] [
+     fhir:name [ fhir:v "Message Structure eHealth" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "email" ] ;
+       fhir:value [ fhir:v "support@be-ehealth-standards.atlassian.net" ] ;
+       fhir:use [ fhir:v "work" ]
+     ] )
+  ] ) ; # 
   fhir:description [ fhir:v "The nursing profile, generic version. Please note the nursing referral for medication does NOT depend on this generic version but is a FHIR prodfile on a different FHIR resource (MedicationRequest)"] ; # 
   fhir:jurisdiction ( [
      fhir:coding ( [
@@ -2138,8 +2156,8 @@
        ] ) ;
        fhir:fixed [
          a fhir:Uri ;
-         fhir:v "https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep"^^xsd:anyURI ;
-         fhir:l <https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep>
+         fhir:v "https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep"^^xsd:anyURI ;
+         fhir:l <https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep>
        ] ;
        fhir:example ( [
          fhir:label [ fhir:v "General" ] ;
@@ -2597,8 +2615,8 @@
        ] ) ;
        fhir:fixed [
          a fhir:Uri ;
-         fhir:v "https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep-short"^^xsd:anyURI ;
-         fhir:l <https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep-short>
+         fhir:v "https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep-short"^^xsd:anyURI ;
+         fhir:l <https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep-short>
        ] ;
        fhir:example ( [
          fhir:label [ fhir:v "General" ] ;

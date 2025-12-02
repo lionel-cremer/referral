@@ -9,8 +9,28 @@
   "version" : "1.0.0",
   "name" : "BeFeedbackToPrescriber",
   "title" : "BeFeedbackToPrescriber",
-  "status" : "draft",
-  "date" : "2025-11-20T14:16:37+00:00",
+  "status" : "active",
+  "date" : "2025-12-02T09:08:53+00:00",
+  "publisher" : "eHealth Platform",
+  "contact" : [{
+    "name" : "eHealth Platform",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.ehealth.fgov.be/standards/fhir"
+    },
+    {
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net"
+    }]
+  },
+  {
+    "name" : "Message Structure eHealth",
+    "telecom" : [{
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net",
+      "use" : "work"
+    }]
+  }],
   "description" : "Whether the prescriber requests feedback on the processing of the order",
   "jurisdiction" : [{
     "coding" : [{

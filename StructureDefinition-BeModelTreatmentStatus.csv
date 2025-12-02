@@ -11,5 +11,3 @@
 ","Status of the task","Status of the task","","","","","","","","","",,,,,"",,,,"BeModelTreatmentStatus.status",1,1,"",""
 "BeModelTreatmentStatus.genericRequestId","BeModelTreatmentStatus.genericRequestId","","","",1,1,"","","","Reference {[]} {[CanonicalType[https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/BeModelReferralPrescription]]}
 ","Reference to the associated referral prescription","Reference to the associated referral prescription","","","","","","","","","",,,,,"",,,,"BeModelTreatmentStatus.genericRequestId",1,1,"",""
-"BeModelTreatmentStatus.output[x]","BeModelTreatmentStatus.output[x]","","","",0,*,"","","","* {[]} {[]}
-","Value or reference to the output(s) of the execution","Value or reference to the output(s) of the execution","","","","","","","","","",,,,,"",,,,"BeModelTreatmentStatus.output[x]",0,*,"",""

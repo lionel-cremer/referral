@@ -9,7 +9,27 @@
   "version" : "1.0.0",
   "name" : "statusReason",
   "status" : "active",
-  "date" : "2025-11-20T14:16:37+00:00",
+  "date" : "2025-12-02T09:08:53+00:00",
+  "publisher" : "eHealth Platform",
+  "contact" : [{
+    "name" : "eHealth Platform",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.ehealth.fgov.be/standards/fhir"
+    },
+    {
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net"
+    }]
+  },
+  {
+    "name" : "Message Structure eHealth",
+    "telecom" : [{
+      "system" : "email",
+      "value" : "support@be-ehealth-standards.atlassian.net",
+      "use" : "work"
+    }]
+  }],
   "description" : "This SearchParameter enables query of ServiceRequests by the statusReason extension.",
   "jurisdiction" : [{
     "coding" : [{
