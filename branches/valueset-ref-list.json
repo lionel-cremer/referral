@@ -43,9 +43,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.1240"],
       "uses" : {
       },
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
       "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/core/ValueSet/be-vs-cd-hcparty",
@@ -117,8 +117,8 @@
       ],
       "uses" : {
       },
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-referral-category",
@@ -151,8 +151,8 @@
       "systems" : ["http://snomed.info/sct"],
       "uses" : {
       },
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-requested-services-nurse",

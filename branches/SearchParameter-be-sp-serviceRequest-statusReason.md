@@ -40,7 +40,7 @@ This SearchParameter enables query of ServiceRequests by the statusReason extens
   "version" : "1.0.0",
   "name" : "statusReason",
   "status" : "active",
-  "date" : "2025-12-02T09:08:53+00:00",
+  "date" : "2025-12-02T09:15:06+00:00",
   "publisher" : "eHealth Platform",
   "contact" : [
     {
