@@ -32,8 +32,28 @@
   <url value="https://www.ehealth.fgov.be/standards/fhir/drp/StructureDefinition/be-referral-servicerequest-nursing"/>
   <version value="1.0.0"/>
   <name value="BeReferralServiceRequestNursing"/>
-  <status value="draft"/>
-  <date value="2025-11-20T14:16:37+00:00"/>
+  <status value="active"/>
+  <date value="2025-12-02T09:08:53+00:00"/>
+  <publisher value="eHealth Platform"/>
+  <contact>
+    <name value="eHealth Platform"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.ehealth.fgov.be/standards/fhir"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="Message Structure eHealth"/>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+      <use value="work"/>
+    </telecom>
+  </contact>
   <description value="The nursing profile, generic version. Please note the nursing referral for medication does NOT depend on this generic version but is a FHIR prodfile on a different FHIR resource (MedicationRequest)"/>
   <jurisdiction>
     <coding>
@@ -1637,7 +1657,7 @@
       <type>
         <code value="uri"/>
       </type>
-      <fixedUri value="https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep"/>
+      <fixedUri value="https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep"/>
       <example>
         <label value="General"/>
         <valueUri value="http://www.acme.com/identifiers/patient"/>
@@ -2014,7 +2034,7 @@
       <type>
         <code value="uri"/>
       </type>
-      <fixedUri value="https://www.ehealth.fgov.be/standards/fhir/referral/NamingSystem/uhmep-short"/>
+      <fixedUri value="https://www.ehealth.fgov.be/standards/fhir/drp/NamingSystem/uhmep-short"/>
       <example>
         <label value="General"/>
         <valueUri value="http://www.acme.com/identifiers/patient"/>

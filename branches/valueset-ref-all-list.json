@@ -12,10 +12,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.141"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
@@ -29,8 +28,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.512"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/event-timing",
@@ -47,8 +46,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.75"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
@@ -62,13 +61,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.45"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-task.html" : "BeReferralTask",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -82,13 +80,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.57"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-task.html" : "BeReferralTask",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -102,13 +99,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.20"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-task.html" : "BeReferralTask",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/medication-as-needed-reason",
@@ -122,10 +118,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.96"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/participant-role",
@@ -139,10 +134,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.152"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/performer-role",
@@ -156,9 +150,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.433"],
       "uses" : {
       },
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/procedure-code",
@@ -172,9 +166,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.427"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/procedure-reason",
@@ -188,9 +181,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.432"],
       "uses" : {
       },
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
@@ -218,10 +210,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.113"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/request-priority",
@@ -235,13 +226,12 @@
       "sources" : ["2.16.840.1.113883.4.642.3.115"],
       "uses" : {
       },
-      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-task.html" : "BeReferralTask",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/request-status",
@@ -255,10 +245,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.111"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/servicerequest-category",
@@ -286,9 +275,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.435"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/task-code",
@@ -302,9 +290,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.1396"],
       "uses" : {
       },
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/task-intent",
@@ -321,9 +309,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.1240"],
       "uses" : {
       },
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/task-status",
@@ -337,9 +325,9 @@
       "sources" : ["2.16.840.1.113883.4.642.3.790"],
       "uses" : {
       },
+      "StructureDefinition-be-referral-task.html" : "BeReferralTask",
       "StructureDefinition-be-organization-task.html" : "BeAssignmentTask",
-      "StructureDefinition-be-performer-task.html" : "BePerformerTask",
-      "StructureDefinition-be-referral-task.html" : "BeReferralTask"
+      "StructureDefinition-be-performer-task.html" : "BePerformerTask"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/timing-abbreviation",
@@ -353,8 +341,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.78"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/units-of-time",
@@ -368,8 +356,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.77"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType",
@@ -383,10 +371,9 @@
       "sources" : ["2.16.840.1.113883.1.11.17660"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/core/ValueSet/be-vs-cd-hcparty",
@@ -405,7 +392,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-annex-81-reason-code",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSAnnex81ReasonCode",
       "title" : "BeVSAnnex81ReasonCode",
       "description" : "DEMONSTRATIVE EXAMPLE - Nurse diagnostics and observations giving cause to the Annex 81",
@@ -417,7 +404,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-annex81-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSAnnex81StatusReason",
       "title" : "BeVSAnnex81StatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Status reason of the Annex 81",
@@ -428,21 +415,16 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-bodysite-nursing",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSBodySiteNursing",
       "title" : "Body Site",
       "description" : "DEMONSTRATIVE EXAMPLE - Body Site",
-      "systems" : ["http://snomed.info/sct"],
-      "uses" : {
-      },
-      "StructureDefinition-BeModelNursingPrescription.html" : "BeModelNursingPrescription",
-      "StructureDefinition-BeModelReferralPrescription.html" : "BeModelReferralPrescription",
-      "StructureDefinition-BeModelRadiologyPrescription.html" : "BeModelRadiologyPrescription"
+      "systems" : ["http://snomed.info/sct"]
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-performer-task-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSPerformerTaskStatusReason",
       "title" : "BeVSPerformerTaskStatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Codes for the current status of a referral prescription.",
@@ -454,7 +436,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-prescription-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSPrescriptionStatusReason",
       "title" : "BeVSPrescriptionStatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Reasons for the status of the prescription",
@@ -463,27 +445,22 @@
       ],
       "uses" : {
       },
-      "StructureDefinition-BeModelNursingPrescription.html" : "BeModelNursingPrescription",
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-BeModelReferralPrescription.html" : "BeModelReferralPrescription",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
       "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
-      "StructureDefinition-BeModelRadiologyPrescription.html" : "BeModelRadiologyPrescription"
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-referral-category",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeReferralCategory",
       "title" : "BeReferralCategory",
       "description" : "DEMONSTRATIVE EXAMPLE - Codes to define the high level category for a referral prescription. SNOMED-CT codes in this valueset are just a draft proposal to give a general idea - pending an official valueset.",
       "systems" : ["http://snomed.info/sct"],
       "uses" : {
       },
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
-      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
+      "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-request-intent",
@@ -497,22 +474,21 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-request-note-type",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSRequestNoteType",
       "title" : "BeVSRequestNoteType",
       "description" : "DEMONSTRATIVE EXAMPLE - Types of notes used in a referral prescription",
       "systems" : ["http://snomed.info/sct"],
       "uses" : {
       },
-      "StructureDefinition-be-annex-81.html" : "BeAnnex81",
-      "StructureDefinition-be-referral-servicerequest-diagnosticimaging.html" : "BeReferralServiceRequestDiagnosticImaging",
+      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing",
       "StructureDefinition-be-referral-servicerequest.html" : "BeReferralServiceRequest",
-      "StructureDefinition-be-referral-servicerequest-nursing.html" : "BeReferralServiceRequestNursing"
+      "StructureDefinition-be-annex-81.html" : "BeAnnex81"
     },
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-requested-services-nurse",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSRequestedServicesNurse",
       "title" : "BeVSRequestedServicesNurse",
       "description" : "DEMONSTRATIVE EXAMPLE - Codes indicating the requests that can be asked from a nurse.",
@@ -527,7 +503,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-requested-services-nurse-detail",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSRequestedServicesNurseDetail",
       "title" : "BeVSRequestedServicesNurseDetail",
       "description" : "DEMONSTRATIVE EXAMPLE - Codes indicating the request details that can be asked from a nurse.",
@@ -551,7 +527,7 @@
     {
       "url" : "https://www.ehealth.fgov.be/standards/fhir/drp/ValueSet/be-vs-treatment-status-reason",
       "version" : "1.0.0",
-      "status" : "draft",
+      "status" : "active",
       "name" : "BeVSTreatmentStatusReason",
       "title" : "BeVSTreatmentStatusReason",
       "description" : "DEMONSTRATIVE EXAMPLE - Codes for the current status of a treatment in a referral prescription.",
